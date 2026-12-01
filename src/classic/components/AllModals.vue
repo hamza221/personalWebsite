@@ -154,6 +154,21 @@
         <Settings />
       </template>
     </Modal>
+    <Modal
+      v-if="worldMap.isOpen"
+      name="world-map"
+      class="travel-map-window"
+      title="World Map"
+      :x="160"
+      :y="70"
+      :minimized="worldMap.isMinimized"
+      :z-index="worldMap.zIndex"
+      @activate="activate('world-map')"
+    >
+      <template #content>
+        <WorldMap />
+      </template>
+    </Modal>
   </div>
 </template>
 <script setup>
@@ -168,6 +183,7 @@ import MiscLinks from '../pages/MiscLinks.vue'
 import Snake from '../pages/Snake.vue'
 import GuestBook from '../pages/GuestBook.vue'
 import Settings from '@/pages/Settings.vue'
+import WorldMap from '@/pages/WorldMap.vue'
 import eventBus from '@/classic/eventBus'
 import { computed, onUnmounted } from 'vue'
 import { useModalsStore } from '@/classic/stores/modals'
@@ -185,6 +201,7 @@ const miscLinks = computed(() => modalsStore.getModal('misc-links'))
 const snake = computed(() => modalsStore.getModal('snake'))
 const guestbook = computed(() => modalsStore.getModal('guestbook'))
 const settings = computed(() => modalsStore.getModal('settings'))
+const worldMap = computed(() => modalsStore.getModal('world-map'))
 
 const onMinimize = (payload) => modalsStore.minimizeModal(payload.name, true)
 const onOpen = (payload) => {
@@ -207,6 +224,10 @@ onUnmounted(() => {
 })
 </script>
 <style lang="scss" scoped>
+.travel-map-window {
+  width: min(660px, calc(100vw - 1rem));
+  height: min(560px, calc(100vh - 4rem));
+}
 .container {
   pointer-events: none;
   width: 100vw;

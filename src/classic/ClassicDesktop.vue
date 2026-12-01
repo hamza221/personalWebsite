@@ -85,6 +85,12 @@ const toggleStartMenu = () => {
           </template>
           Settings
         </MenuButton>
+        <MenuButton name="world-map" @click="toggleStartMenu">
+          <template #icon>
+            <img src="@/assets/world-map-classic.ico" alt="" />
+          </template>
+          World Map
+        </MenuButton>
       </StartMenu>
     </main>
   </div>

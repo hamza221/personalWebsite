@@ -1,0 +1,2009 @@
+[
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Akrotiri Sovereign Base Area",
+    "name": "Akrotiri Sovereign Base Area",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AX",
+    "name": "Aland",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AL",
+    "name": "Albania",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Tirana",
+        "wentTo": true,
+        "latitude": 41.32744,
+        "longitude": 19.81866,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "DZ",
+    "name": "Algeria",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Souk Ahrass",
+        "wentTo": true,
+        "latitude": 36.28639,
+        "longitude": 7.95111,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "AS",
+    "name": "American Samoa",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AD",
+    "name": "Andorra",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AI",
+    "name": "Anguilla",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AQ",
+    "name": "Antarctica",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AG",
+    "name": "Antigua and Barbuda",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AM",
+    "name": "Armenia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AW",
+    "name": "Aruba",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Ashmore and Cartier Islands",
+    "name": "Ashmore and Cartier Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Vienna",
+        "wentTo": true,
+        "latitude": 48.20849,
+        "longitude": 16.37208,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaijan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BH",
+    "name": "Bahrain",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Bajo Nuevo Bank (Petrel Is.)",
+    "name": "Bajo Nuevo Bank (Petrel Is.)",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Baykonur Cosmodrome",
+    "name": "Baykonur Cosmodrome",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BY",
+    "name": "Belarus",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Brussels",
+        "wentTo": true,
+        "latitude": 50.85045,
+        "longitude": 4.34878,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BJ",
+    "name": "Benin",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BM",
+    "name": "Bermuda",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BT",
+    "name": "Bhutan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Bir Tawil",
+    "name": "Bir Tawil",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BO",
+    "name": "Bolivia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia and Herzegovina",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Brazilian Island",
+    "name": "Brazilian Island",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "IO",
+    "name": "British Indian Ocean Territory",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "VG",
+    "name": "British Virgin Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CV",
+    "name": "Cabo Verde",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KH",
+    "name": "Cambodia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CM",
+    "name": "Cameroon",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KY",
+    "name": "Cayman Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CF",
+    "name": "Central African Republic",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TD",
+    "name": "Chad",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Clipperton Island",
+    "name": "Clipperton Island",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KM",
+    "name": "Comoros",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CK",
+    "name": "Cook Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Coral Sea Islands",
+    "name": "Coral Sea Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CR",
+    "name": "Costa Rica",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CW",
+    "name": "Cura\u00e7ao",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CY",
+    "name": "Cyprus",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Cyprus No Mans Area",
+    "name": "Cyprus No Mans Area",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CZ",
+    "name": "Czechia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CD",
+    "name": "Democratic Republic of the Congo",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Dhekelia Sovereign Base Area",
+    "name": "Dhekelia Sovereign Base Area",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "DM",
+    "name": "Dominica",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "DO",
+    "name": "Dominican Republic",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TL",
+    "name": "East Timor",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "EC",
+    "name": "Ecuador",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SV",
+    "name": "El Salvador",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GQ",
+    "name": "Equatorial Guinea",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ER",
+    "name": "Eritrea",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ET",
+    "name": "Ethiopia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "FK",
+    "name": "Falkland Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "FO",
+    "name": "Faroe Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "FM",
+    "name": "Federated States of Micronesia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "wentTo": true,
+    "cities": [
+      { "name": "Paris", "wentTo": true, "latitude": 48.85341, "longitude": 2.3488, "image": null },
+      {
+        "name": "Starsbourgh",
+        "wentTo": true,
+        "latitude": 48.58392,
+        "longitude": 7.74553,
+        "image": null
+      },
+      { "name": "Lyon", "wentTo": true, "latitude": 45.74906, "longitude": 4.84789, "image": null },
+      { "name": "Nice", "wentTo": true, "latitude": 43.70313, "longitude": 7.26608, "image": null },
+      {
+        "name": "Marseille",
+        "wentTo": true,
+        "latitude": 43.29695,
+        "longitude": 5.38107,
+        "image": null
+      },
+      {
+        "name": "Grenoble",
+        "wentTo": true,
+        "latitude": 45.17869,
+        "longitude": 5.71479,
+        "image": null
+      },
+      {
+        "name": "Montpelier",
+        "wentTo": true,
+        "latitude": 43.61093,
+        "longitude": 3.87635,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "PF",
+    "name": "French Polynesia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TF",
+    "name": "French Southern and Antarctic Lands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GM",
+    "name": "Gambia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Darmstadt",
+        "wentTo": true,
+        "latitude": 49.87167,
+        "longitude": 8.65027,
+        "image": null
+      },
+      {
+        "name": "Berlin",
+        "wentTo": true,
+        "latitude": 52.52437,
+        "longitude": 13.41053,
+        "image": null
+      },
+      {
+        "name": "Hamburg",
+        "wentTo": true,
+        "latitude": 53.55073,
+        "longitude": 9.99302,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GI",
+    "name": "Gibraltar",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Athens",
+        "wentTo": true,
+        "latitude": 37.98376,
+        "longitude": 23.72784,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "GL",
+    "name": "Greenland",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GD",
+    "name": "Grenada",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GU",
+    "name": "Guam",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GG",
+    "name": "Guernsey",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GN",
+    "name": "Guinea",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GW",
+    "name": "Guinea-Bissau",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "HT",
+    "name": "Haiti",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "HM",
+    "name": "Heard Island and McDonald Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "HK",
+    "name": "Hong Kong S.A.R.",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Budapest",
+        "wentTo": true,
+        "latitude": 47.49835,
+        "longitude": 19.04045,
+        "image": null
+      },
+      {
+        "name": "Debrecen",
+        "wentTo": true,
+        "latitude": 47.53167,
+        "longitude": 21.62444,
+        "image": null
+      },
+      {
+        "name": "Miskolc",
+        "wentTo": true,
+        "latitude": 48.10327,
+        "longitude": 20.77806,
+        "image": null
+      },
+      {
+        "name": "Szeged",
+        "wentTo": true,
+        "latitude": 46.253,
+        "longitude": 20.14824,
+        "image": null
+      },
+      {
+        "name": "Esztergom",
+        "wentTo": true,
+        "latitude": 47.7928,
+        "longitude": 18.74148,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "IS",
+    "name": "Iceland",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Indian Ocean Territories",
+    "name": "Indian Ocean Territories",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "IQ",
+    "name": "Iraq",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "IM",
+    "name": "Isle of Man",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Milano",
+        "wentTo": true,
+        "latitude": 45.46427,
+        "longitude": 9.18951,
+        "image": null
+      },
+      {
+        "name": "Bolzano",
+        "wentTo": true,
+        "latitude": 46.49067,
+        "longitude": 11.33982,
+        "image": null
+      },
+      { "name": "Rome", "wentTo": true, "latitude": 41.89193, "longitude": 12.51133, "image": null }
+    ]
+  },
+  {
+    "code": "CI",
+    "name": "Ivory Coast",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "JM",
+    "name": "Jamaica",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "JE",
+    "name": "Jersey",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "JO",
+    "name": "Jordan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Kosovo",
+    "name": "Kosovo",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KW",
+    "name": "Kuwait",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KG",
+    "name": "Kyrgyzstan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LB",
+    "name": "Lebanon",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LY",
+    "name": "Libya",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MO",
+    "name": "Macao S.A.R",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MG",
+    "name": "Madagascar",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Kuala lumpur",
+        "wentTo": true,
+        "latitude": 3.1412,
+        "longitude": 101.68653,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "MV",
+    "name": "Maldives",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MH",
+    "name": "Marshall Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MR",
+    "name": "Mauritania",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MU",
+    "name": "Mauritius",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MD",
+    "name": "Moldova",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MC",
+    "name": "Monaco",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Monaco",
+        "wentTo": true,
+        "latitude": 43.73718,
+        "longitude": 7.42145,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "MN",
+    "name": "Mongolia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ME",
+    "name": "Montenegro",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MS",
+    "name": "Montserrat",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MA",
+    "name": "Morocco",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambique",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NA",
+    "name": "Namibia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Amesterdam",
+        "wentTo": true,
+        "latitude": 52.37403,
+        "longitude": 4.88969,
+        "image": null
+      },
+      {
+        "name": "Vinkiveen",
+        "wentTo": true,
+        "latitude": 52.21507,
+        "longitude": 4.93372,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "NC",
+    "name": "New Caledonia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NI",
+    "name": "Nicaragua",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NU",
+    "name": "Niue",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NF",
+    "name": "Norfolk Island",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KP",
+    "name": "North Korea",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MK",
+    "name": "North Macedonia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Northern Cyprus",
+    "name": "Northern Cyprus",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MP",
+    "name": "Northern Mariana Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PW",
+    "name": "Palau",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PS",
+    "name": "Palestine",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PG",
+    "name": "Papua New Guinea",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PN",
+    "name": "Pitcairn Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Warsaw",
+        "wentTo": true,
+        "latitude": 52.22977,
+        "longitude": 21.01178,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Lisbon",
+        "wentTo": true,
+        "latitude": 38.72509,
+        "longitude": -9.1498,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "PR",
+    "name": "Puerto Rico",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "RS",
+    "name": "Republic of Serbia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CG",
+    "name": "Republic of the Congo",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "RU",
+    "name": "Russia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "BL",
+    "name": "Saint Barthelemy",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SH",
+    "name": "Saint Helena",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KN",
+    "name": "Saint Kitts and Nevis",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LC",
+    "name": "Saint Lucia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "MF",
+    "name": "Saint Martin",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "PM",
+    "name": "Saint Pierre and Miquelon",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "VC",
+    "name": "Saint Vincent and the Grenadines",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SM",
+    "name": "San Marino",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Makkah",
+        "wentTo": true,
+        "latitude": 21.42664,
+        "longitude": 39.82563,
+        "image": null
+      },
+      {
+        "name": "Medina",
+        "wentTo": true,
+        "latitude": 24.46861,
+        "longitude": 39.61417,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "Scarborough Reef",
+    "name": "Scarborough Reef",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Serranilla Bank",
+    "name": "Serranilla Bank",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Siachen Glacier",
+    "name": "Siachen Glacier",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SX",
+    "name": "Sint Maarten",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Bratislava",
+        "wentTo": true,
+        "latitude": 48.14816,
+        "longitude": 17.10674,
+        "image": null
+      },
+      { "name": "Ždiar", "wentTo": true, "latitude": 49.271, "longitude": 20.26239, "image": null },
+      {
+        "name": "Štúrovo",
+        "wentTo": true,
+        "latitude": 47.79495,
+        "longitude": 18.7175,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SB",
+    "name": "Solomon Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SO",
+    "name": "Somalia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Somaliland",
+    "name": "Somaliland",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GS",
+    "name": "South Georgia and the Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SS",
+    "name": "South Sudan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "Southern Patagonian Ice Field",
+    "name": "Southern Patagonian Ice Field",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Barcelona",
+        "wentTo": true,
+        "latitude": 41.38879,
+        "longitude": 2.15899,
+        "image": null
+      },
+      {
+        "name": "Madrid",
+        "wentTo": true,
+        "latitude": 40.4165,
+        "longitude": -3.70256,
+        "image": null
+      },
+      {
+        "name": "Alicante",
+        "wentTo": true,
+        "latitude": 38.34517,
+        "longitude": -0.48149,
+        "image": null
+      },
+      {
+        "name": "Valencia",
+        "wentTo": true,
+        "latitude": 39.47391,
+        "longitude": -0.37966,
+        "image": null
+      },
+      {
+        "name": "Mallorca",
+        "wentTo": true,
+        "latitude": 39.6078,
+        "longitude": 3.01197,
+        "image": null
+      },
+      {
+        "name": "Toledo",
+        "wentTo": true,
+        "latitude": 39.8581,
+        "longitude": -4.02263,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "Spratly Islands",
+    "name": "Spratly Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SD",
+    "name": "Sudan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Stockholm",
+        "wentTo": true,
+        "latitude": 59.32938,
+        "longitude": 18.06871,
+        "image": null
+      },
+      { "name": "Umea", "wentTo": true, "latitude": 63.82842, "longitude": 20.25972, "image": null }
+    ]
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SY",
+    "name": "Syria",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ST",
+    "name": "S\u00e3o Tom\u00e9 and Principe",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "CN-TW",
+    "name": "Taiwan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TJ",
+    "name": "Tajikistan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Chiang mai",
+        "wentTo": true,
+        "latitude": 18.79038,
+        "longitude": 98.98468,
+        "image": null
+      },
+      {
+        "name": "Chaing rai",
+        "wentTo": true,
+        "latitude": 19.90858,
+        "longitude": 99.8325,
+        "image": null
+      },
+      {
+        "name": "Bangkok",
+        "wentTo": true,
+        "latitude": 13.75398,
+        "longitude": 100.50144,
+        "image": null
+      },
+      {
+        "name": "Phuket",
+        "wentTo": true,
+        "latitude": 7.89059,
+        "longitude": 98.3981,
+        "image": null
+      },
+      { "name": "Pai", "wentTo": true, "latitude": 19.36168, "longitude": 98.43973, "image": null }
+    ]
+  },
+  {
+    "code": "BS",
+    "name": "The Bahamas",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TT",
+    "name": "Trinidad and Tobago",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "wentTo": true,
+    "cities": [
+      { "name": "Béja", "wentTo": true, "latitude": 36.72564, "longitude": 9.18169, "image": null },
+      {
+        "name": "Ben Arous",
+        "wentTo": true,
+        "latitude": 36.75452,
+        "longitude": 10.22167,
+        "image": null
+      },
+      {
+        "name": "Bizerte",
+        "wentTo": true,
+        "latitude": 37.27442,
+        "longitude": 9.87391,
+        "image": null
+      },
+      {
+        "name": "Gabès",
+        "wentTo": true,
+        "latitude": 33.88146,
+        "longitude": 10.0982,
+        "image": null
+      },
+      {
+        "name": "Jendouba",
+        "wentTo": true,
+        "latitude": 36.50114,
+        "longitude": 8.78024,
+        "image": null
+      },
+      {
+        "name": "Kairouan",
+        "wentTo": true,
+        "latitude": 35.6781,
+        "longitude": 10.09633,
+        "image": null
+      },
+      { "name": "Kef", "wentTo": true, "latitude": 36.17424, "longitude": 8.70486, "image": null },
+      {
+        "name": "Mahdia",
+        "wentTo": true,
+        "latitude": 35.50472,
+        "longitude": 11.06222,
+        "image": null
+      },
+      {
+        "name": "Manouba",
+        "wentTo": true,
+        "latitude": 36.81006,
+        "longitude": 10.09557,
+        "image": null
+      },
+      {
+        "name": "Médenine",
+        "wentTo": true,
+        "latitude": 33.35495,
+        "longitude": 10.50548,
+        "image": null
+      },
+      {
+        "name": "Monastir",
+        "wentTo": true,
+        "latitude": 35.77799,
+        "longitude": 10.82617,
+        "image": null
+      },
+      {
+        "name": "Nabeul",
+        "wentTo": true,
+        "latitude": 36.45606,
+        "longitude": 10.73763,
+        "image": null
+      },
+      {
+        "name": "Sfax",
+        "wentTo": true,
+        "latitude": 34.74056,
+        "longitude": 10.76028,
+        "image": null
+      },
+      {
+        "name": "Siliana",
+        "wentTo": true,
+        "latitude": 36.08497,
+        "longitude": 9.37082,
+        "image": null
+      },
+      {
+        "name": "Sousse",
+        "wentTo": true,
+        "latitude": 35.82539,
+        "longitude": 10.63699,
+        "image": null
+      },
+      {
+        "name": "Tataouine",
+        "wentTo": true,
+        "latitude": 32.92967,
+        "longitude": 10.45177,
+        "image": null
+      },
+      {
+        "name": "Tozeur",
+        "wentTo": true,
+        "latitude": 33.91968,
+        "longitude": 8.13352,
+        "image": null
+      },
+      {
+        "name": "Tunis",
+        "wentTo": true,
+        "latitude": 36.81897,
+        "longitude": 10.16579,
+        "image": null
+      },
+      {
+        "name": "Zaghouan",
+        "wentTo": true,
+        "latitude": 36.40291,
+        "longitude": 10.14292,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "TR",
+    "name": "Turkey",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Istanbul",
+        "wentTo": true,
+        "latitude": 41.01384,
+        "longitude": 28.94966,
+        "image": null
+      },
+      {
+        "name": "Antalya",
+        "wentTo": true,
+        "latitude": 36.90812,
+        "longitude": 30.69556,
+        "image": null
+      },
+      {
+        "name": "Göreme",
+        "wentTo": true,
+        "latitude": 38.64284,
+        "longitude": 34.82885,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "TM",
+    "name": "Turkmenistan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TC",
+    "name": "Turks and Caicos Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "US Naval Base Guantanamo Bay",
+    "name": "US Naval Base Guantanamo Bay",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "TZ",
+    "name": "United Republic of Tanzania",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "UM",
+    "name": "United States Minor Outlying Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "VI",
+    "name": "United States Virgin Islands",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "US",
+    "name": "United States of America",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "UZ",
+    "name": "Uzbekistan",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "VA",
+    "name": "Vatican",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "wentTo": true,
+    "cities": [
+      {
+        "name": "Hanoi",
+        "wentTo": true,
+        "latitude": 21.0245,
+        "longitude": 105.84117,
+        "image": null
+      },
+      {
+        "name": "Ha giang",
+        "wentTo": true,
+        "latitude": 22.82333,
+        "longitude": 104.98357,
+        "image": null
+      }
+    ]
+  },
+  {
+    "code": "WF",
+    "name": "Wallis and Futuna",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "EH",
+    "name": "Western Sahara",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "YE",
+    "name": "Yemen",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ZM",
+    "name": "Zambia",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "wentTo": false,
+    "cities": []
+  },
+  {
+    "code": "SZ",
+    "name": "eSwatini",
+    "wentTo": false,
+    "cities": []
+  }
+]

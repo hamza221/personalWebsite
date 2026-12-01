@@ -15,6 +15,7 @@ export const useModalsStore = defineStore('modals', {
       new Modal('snake', 'Snake'),
       new Modal('guestbook', 'Guest book'),
       new Modal('settings', 'Settings'),
+      new Modal('world-map', 'World Map'),
     ],
     topZIndex: 100,
   }),

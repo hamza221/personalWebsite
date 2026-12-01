@@ -14,9 +14,11 @@ import MiscLinks from './pages/MiscLinks.vue'
 import Snake from './pages/Snake.vue'
 import GuestBook from './pages/GuestBook.vue'
 import Settings from '@/pages/Settings.vue'
+import WorldMap from '@/pages/WorldMap.vue'
 import welcomeIcon from '@/assets/welcome.ico'
 import contactIcon from '@/assets/contact.png'
 import internetIcon from '@/assets/internet.png'
+import worldMapIcon from '@/assets/world-map-xp.ico'
 import photographyIcon from '@/assets/photgraphy.png'
 import resumeIcon from '@/assets/resume.png'
 import experimentsIcon from '@/assets/experiments.ico'
@@ -28,6 +30,17 @@ import { playAppClick } from '@/utils/uiSounds'
 
 // x/y/w/h seed the initial geometry; wxp owns position, size, and state afterwards.
 const apps = [
+  {
+    name: 'world-map',
+    title: 'World Map',
+    label: 'World Map',
+    icon: worldMapIcon,
+    component: WorldMap,
+    x: '160px',
+    y: '70px',
+    w: '660px',
+    h: '560px',
+  },
   {
     name: 'welcome',
     title: 'Welcome',

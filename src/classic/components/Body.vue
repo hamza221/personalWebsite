@@ -124,6 +124,19 @@
           <p class="app-name">Settings</p>
         </template>
       </Application>
+      <Application
+        :x="312"
+        :y="180"
+        name="world-map"
+        persist-position-key="portfolio:icon:v1:world-map"
+      >
+        <template #icon>
+          <img src="@/assets/world-map-classic.ico" alt="" />
+        </template>
+        <template #title>
+          <p class="app-name">World Map</p>
+        </template>
+      </Application>
       <div
         v-if="selectionRect"
         class="selection-marquee"
